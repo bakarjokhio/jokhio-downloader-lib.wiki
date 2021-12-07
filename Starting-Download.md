@@ -1,9 +1,4 @@
-Welcome to the jokhio-downloader-lib wiki!
-In this wiki you'll find how to use and details about the library.
-
-## 2. Downloading 
-
- before downloading you should also check if doenloadService is not null using this code ` downloadService != null `
+before downloading you should also check if doenloadService is not null using this code ` downloadService != null `
 
 ![Screenshot_20211129-194852~2](https://user-images.githubusercontent.com/61370010/143891359-3a19467b-f4f2-44a2-aff6-8d6a0cfd3ec5.png)
 
