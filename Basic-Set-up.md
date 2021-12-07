@@ -1,6 +1,3 @@
-## 1.Set Up
-
-
 ### import required class
 
 After adding library to your project in order to use it you have to add this important statement 
