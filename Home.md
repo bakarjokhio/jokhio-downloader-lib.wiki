@@ -4,7 +4,7 @@ This wiki is actually **how to use guide** and **official documentation** about 
 
 #### before you start
 
-### Download library and add to your project
+**Download library and add to your project**
 
 you can download 
 
