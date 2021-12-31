@@ -24,5 +24,6 @@ https://youtu.be/YUjx_RK9fVg
 
 #### Next Steps 
 
-1. [Basic setup](https://github.com/bakarjokhio/jokhio-downloader-lib/wiki/Basic-Set-up)
-2. [Starting Download](https://github.com/bakarjokhio/jokhio-downloader-lib/wiki/Starting-Download)
+1. [Basic setup](https://github.com/bakarjokhio/jokhio-downloader-lib/wiki/1.-Basic-Set-up)
+2. [Starting Download](https://github.com/bakarjokhio/jokhio-downloader-lib/wiki/2.-Starting-Download)
+3. [Monitoring Progress & Control Download](https://github.com/bakarjokhio/jokhio-downloader-lib/wiki/3.-Monitor-Progress-and-Pause-Resume)
